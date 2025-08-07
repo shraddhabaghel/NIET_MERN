@@ -1,0 +1,9 @@
+body{
+    background-image: linear-gradient(to Left,rgb(160, 128, 128),rgb(98, 98, 236),rgb(136, 136, 77));
+    text-align: center;
+    color: rgb(229, 242, 242);
+}
+
+h3{
+    color : blue;
+}

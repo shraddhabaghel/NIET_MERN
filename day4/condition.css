@@ -1,0 +1,44 @@
+body{
+    background: lightblue;
+    text-align: center;
+}
+
+div{
+    height: 200px;
+    width: 200px;
+    background: black;
+    margin-left: 43%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+/* 
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: lightblue;
+  font-family: sans-serif;
+}
+
+div {
+  height: 200px;
+  width: 200px;
+  background: black;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+} */

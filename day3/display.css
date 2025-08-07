@@ -1,0 +1,25 @@
+h1{
+    opacity: 1;
+}
+.one{
+    height:100px;
+    background: red;
+    width: 100px;
+    left: 30px;
+    position: absolute;
+    top: 40px;
+    z-index: 1;
+}
+.two{
+    height: 100px;
+    background: black;
+    width: 100px;
+    position: relative;
+    z-index: 2;
+}
+.main{
+    border: 2px solid blue;
+    width: 300px;
+    height: 300px;
+    margin-left: 200px;
+}
